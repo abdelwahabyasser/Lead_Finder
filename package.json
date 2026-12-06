@@ -1,0 +1,17 @@
+{
+  "name": "lead-finder",
+  "version": "1.0.0",
+  "description": "Find companies that are likely to buy what you sell: discovery, enrichment, intent signals, scoring, pipeline and AI outreach.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/core.test.js"
+  },
+  "engines": { "node": ">=18.17" },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "*"
+  },
+  "license": "MIT"
+}
